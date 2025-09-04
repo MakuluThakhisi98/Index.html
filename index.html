@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A sample accessible and SEO-friendly web page using HTML5 semantic tags.">
+    <meta name="keywords" content="HTML5, SEO, Accessibility, Semantic, Web Page">
+    <meta name="author" content="Makulu Thakhisi">
+    <title>Accessible & SEO-Friendly Web Page</title>
+
+    <!-- Fallback font for accessibility -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        header, nav, main, footer, section, article, aside {
+            padding: 1em;
+        }
+
+        nav a {
+            margin-right: 15px;
+        }
+
+        .screen-reader-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header: Site logo and navigation -->
+    <header role="banner">
+        <h1>My Accessible Website</h1>
+        <p class="screen-reader-only">Welcome to our website, accessible and SEO-friendly.</p>
+        
+        <nav role="navigation" aria-label="Main Menu">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main content area -->
+    <main role="main">
+        <!-- Home Section -->
+        <section id="home">
+            <h2>Welcome to Our Website</h2>
+            <p>We provide high-quality solutions for your web development needs. Our focus is accessibility and search engine optimization.</p>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Us</h2>
+            <article>
+                <h3>Our Mission</h3>
+                <p>We aim to make the web accessible for everyone, ensuring usability, discoverability, and inclusivity.</p>
+            </article>
+            <article>                                                                                                                                                                                              
+                <h3>Our Vision</h3>
+                <p>Creating a digital world where websites are easy to navigate and search engine friendly.</p>
+            </article>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services">
+            <h2>Services</h2>
+            <ul>
+                <li>Web Design & Development</li>
+                <li>SEO Optimization</li>
+                <li>Accessibility Audits</li>
+                <li>Content Strategy</li>
+            </ul>
+        </section>
+
+        <!-- Aside Section for extra info -->
+        <aside>
+            <h2>Latest News</h2>
+            <p>Check out our blog for tips on web accessibility and SEO best practices.</p>
+        </aside>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <p>&copy; 2025 My Accessible Website. All Rights Reserved.</p>
+        <nav aria-label="Footer Menu">
+            <ul>
+                <li><a href="#privacy">Privacy Policy</a></li>
+                <li><a href="#terms">Terms of Service</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+</body>
+</html>
